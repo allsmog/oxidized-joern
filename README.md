@@ -1,13 +1,17 @@
 # Oxidized Joern
 
+[![License Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![CI](https://github.com/allsmog/oxidized-joern/actions/workflows/cpg-rs.yml/badge.svg)](https://github.com/allsmog/oxidized-joern/actions/workflows/cpg-rs.yml)
+[![Release](https://img.shields.io/github/v/release/allsmog/oxidized-joern)](https://github.com/allsmog/oxidized-joern/releases)
+
 Oxidized Joern is a Rust-native code property graph CLI for repository
 analysis. The public release contains one executable, `cpg`. It can build and
 save graphs, run source-to-sink analysis, produce SARIF, export graph views,
 serve saved graphs, and expose an MCP server.
 
-This project is an independent fork of
-[Joern](https://github.com/joernio/joern). It is not an official Joern
-distribution.
+This independent [Joern fork](https://github.com/joernio/joern) ships one `cpg` executable with no JVM dependency. Use it for the documented C analysis workflows or to review experimental frontends.
+
+[Get a native preview build](#install-a-preview-release) · [Read the compatibility matrix](cpg-rs/COMPATIBILITY.md)
 
 ## Release status
 
